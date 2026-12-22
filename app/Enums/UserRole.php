@@ -4,7 +4,7 @@ namespace App\Enums;
 
 enum UserRole: string
 {
-    case Guru = 'guru';
+    case Mentor = 'mentor';
     case Murid = 'murid';
     case Admin = 'admin';
 
@@ -16,14 +16,14 @@ enum UserRole: string
      */
     public static function registrable(): array
     {
-        return [self::Guru->value, self::Murid->value];
+        return [self::Mentor->value, self::Murid->value];
     }
 
     public function label(): string
     {
         return match ($this) {
-            self::Guru => 'Guru / Mentor',
-            self::Murid => 'Murid / Orang Tua',
+            self::Mentor => 'Mentor',
+            self::Murid => 'Murid',
             self::Admin => 'Admin',
         };
     }

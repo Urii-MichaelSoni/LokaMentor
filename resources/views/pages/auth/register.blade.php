@@ -15,9 +15,9 @@
 
                 <div class="grid grid-cols-2 gap-3">
                     <label class="cursor-pointer">
-                        <input type="radio" name="role" value="guru" class="peer sr-only" @checked($role === 'guru') required>
+                        <input type="radio" name="role" value="mentor" class="peer sr-only" @checked($role === 'mentor') required>
                         <span class="flex h-full flex-col gap-1 rounded-xl border border-zinc-200 bg-white p-4 text-sm transition peer-checked:border-teal-600 peer-checked:ring-2 peer-checked:ring-teal-600 peer-focus-visible:ring-2 peer-focus-visible:ring-teal-600 dark:border-zinc-700 dark:bg-zinc-900">
-                            <span class="font-semibold text-zinc-900 dark:text-white">Guru / Mentor</span>
+                            <span class="font-semibold text-zinc-900 dark:text-white">Mentor</span>
                             <span class="text-xs text-zinc-500 dark:text-zinc-400">Saya ingin mengajar dan mencari murid</span>
                         </span>
                     </label>
@@ -25,8 +25,8 @@
                     <label class="cursor-pointer">
                         <input type="radio" name="role" value="murid" class="peer sr-only" @checked($role === 'murid') required>
                         <span class="flex h-full flex-col gap-1 rounded-xl border border-zinc-200 bg-white p-4 text-sm transition peer-checked:border-teal-600 peer-checked:ring-2 peer-checked:ring-teal-600 peer-focus-visible:ring-2 peer-focus-visible:ring-teal-600 dark:border-zinc-700 dark:bg-zinc-900">
-                            <span class="font-semibold text-zinc-900 dark:text-white">Murid / Orang Tua</span>
-                            <span class="text-xs text-zinc-500 dark:text-zinc-400">Saya ingin mencari guru atau mentor</span>
+                            <span class="font-semibold text-zinc-900 dark:text-white">Murid</span>
+                            <span class="text-xs text-zinc-500 dark:text-zinc-400">Saya ingin belajar bersama mentor</span>
                         </span>
                     </label>
                 </div>

@@ -37,9 +37,9 @@ class UserFactory extends Factory
         ];
     }
 
-    public function guru(): static
+    public function mentor(): static
     {
-        return $this->state(fn (array $attributes) => ['role' => UserRole::Guru]);
+        return $this->state(fn (array $attributes) => ['role' => UserRole::Mentor]);
     }
 
     public function murid(): static
