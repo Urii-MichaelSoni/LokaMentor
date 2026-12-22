@@ -58,6 +58,11 @@ class User extends Authenticatable implements MustVerifyEmail, PasskeyUser
         return $this->role === UserRole::Mentor;
     }
 
+    public function isDesigner(): bool
+    {
+        return $this->role === UserRole::Designer;
+    }
+
     public function mentorProfile(): HasOne
     {
         return $this->hasOne(MentorProfile::class);

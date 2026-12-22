@@ -92,3 +92,16 @@ test('mentors with the same name get unique profile slugs', function () {
 
     expect($slugs)->toBe(['budi-santoso', 'budi-santoso-2']);
 });
+
+test('designer accounts cannot be created through the registration form', function () {
+    $this->post(route('register.store'), [
+        'name' => 'Calon Designer',
+        'email' => 'designer@example.com',
+        'role' => 'designer',
+        'password' => 'password',
+        'password_confirmation' => 'password',
+    ])->assertSessionHasErrors('role');
+
+    $this->assertGuest();
+    expect(User::where('email', 'designer@example.com')->exists())->toBeFalse();
+});

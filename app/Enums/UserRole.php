@@ -7,6 +7,7 @@ enum UserRole: string
     case Mentor = 'mentor';
     case Murid = 'murid';
     case Admin = 'admin';
+    case Designer = 'designer';
 
     /**
      * Peran yang boleh dipilih sendiri oleh pengunjung saat mendaftar.
@@ -25,6 +26,7 @@ enum UserRole: string
             self::Mentor => 'Mentor',
             self::Murid => 'Murid',
             self::Admin => 'Admin',
+            self::Designer => 'Designer',
         };
     }
 }
